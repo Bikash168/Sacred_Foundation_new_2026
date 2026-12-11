@@ -24,6 +24,7 @@ interface FocusCard {
   href: string;
   image: string;
   imageAlt: string;
+  collageImages?: { src: string; alt: string }[];
   icon: LucideIcon;
   topBorderClass: string;
   iconBgClass: string;
