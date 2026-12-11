@@ -15,70 +15,80 @@ interface MomentCard {
 
 const MOMENT_CARDS: MomentCard[] = [
   {
-    badge: 'PUBLIC HEALTH • BLOOD & SANITATION',
+    badge: 'HEALTH',
     title: 'Mega Blood Donation & Swachhta Drives',
     images: [
-      '/images/initiatives/mega-blood-donation.jpg',
-      '/images/initiatives/blood-donation-camp-1.jpg',
-      '/images/initiatives/swachhta-shramdaan.jpg',
-      '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg'
+      '/images/initiatives/health-1.jpg',
+      '/images/initiatives/health-2.jpg',
+      '/images/initiatives/health-3.jpg',
+      '/images/initiatives/health-4.jpg',
+      '/images/initiatives/health-5.jpg',
+      '/images/initiatives/health-6.jpg'
     ]
   },
   {
-    badge: 'CLEAN ENERGY • GREEN INFRASTRUCTURE',
+    badge: 'ENVIRONMENT',
     title: 'Solar Power, Composting & Water Recycling',
     images: [
-      '/images/initiatives/solar-inauguration.jpg',
-      '/images/initiatives/compost-unit.jpg',
-      '/images/initiatives/stp-water-plant.jpg',
-      '/images/initiatives/waste-segregation-bins.jpg'
+      '/images/initiatives/env-1.jpg',
+      '/images/initiatives/env-2.jpg',
+      '/images/initiatives/env-3.jpg',
+      '/images/initiatives/env-4.jpg',
+      '/images/initiatives/env-5.jpg',
+      '/images/initiatives/env-6.jpg',
+      '/images/initiatives/env-7.jpg',
+      '/images/initiatives/env-8.jpg',
+      '/images/initiatives/env-9.jpg',
+      '/images/initiatives/env-10.jpg',
+      '/images/initiatives/env-11.jpg',
+      '/images/initiatives/env-12.jpg'
     ]
   },
   {
-    badge: 'AGRO-ECOLOGY • POLY HOUSE LABS',
-    title: 'Climate-Controlled Green House & Organics',
-    images: [
-      '/images/initiatives/greenhouse-saffron.jpg',
-      '/images/initiatives/polyhouse-organic.jpg',
-      '/images/initiatives/trash-to-craft.jpg',
-      '/images/drive/photo_47_IMG_20251219_155359.jpg'
-    ]
-  },
-  {
-    badge: 'CONCLAVES • INNOVATION & SKILLS',
+    badge: 'SKILL DEVELOPMENT',
     title: 'BPUT Research & ODSIC Project Conclaves',
     images: [
-      '/images/initiatives/bput-research-conclave.jpg',
-      '/images/initiatives/odsic-project-competition.jpg',
-      '/images/drive/photo_1__MG_2324.JPG',
-      '/images/drive/photo_35_Facilities12.JPG'
+      '/images/initiatives/skill-1.jpg',
+      '/images/initiatives/skill-2.jpg',
+      '/images/initiatives/skill-3.jpg',
+      '/images/initiatives/skill-4.jpg',
+      '/images/initiatives/skill-5.jpg',
+      '/images/initiatives/skill-6.jpg',
+      '/images/initiatives/skill-7.jpg',
+      '/images/initiatives/skill-8.jpg',
+      '/images/initiatives/skill-9.jpg',
+      '/images/initiatives/skill-10.jpg',
+      '/images/initiatives/skill-11.jpg',
+      '/images/initiatives/skill-12.jpg',
+      '/images/initiatives/skill-13.jpg'
     ]
   },
   {
-    badge: 'WOMEN & YOUTH • STATEWIDE OUTREACH',
+    badge: 'OUTREACH',
     title: 'Odisha Women’s Conclave & Plastic-Free Policy',
     images: [
-      '/images/initiatives/odisha-womens-conclave.jpg',
-      '/images/initiatives/plastic-free-meeting.jpg',
-      '/images/initiatives/solar-press-interview.jpg',
-      '/images/drive/photo_45_IMG_20251219_155051.jpg'
-    ]
-  },
-  {
-    badge: 'SKILLEM WORKSHOP • BHADRAK CENTER',
-    title: 'Women SHG Tailoring & Stitching Hub',
-    images: [
-      '/images/drive/photo_38_IMG_20250712_125403.jpg',
-      '/images/drive/photo_40_IMG_20250712_130414.jpg',
-      '/images/drive/photo_41_IMG_20250712_133612.jpg',
-      '/images/drive/photo_43_IMG_20250712_134816.jpg'
+      '/images/initiatives/outreach-1.jpg',
+      '/images/initiatives/outreach-2.jpg',
+      '/images/initiatives/outreach-3.jpg',
+      '/images/initiatives/outreach-4.jpg',
+      '/images/initiatives/outreach-5.jpg',
+      '/images/initiatives/outreach-6.jpg',
+      '/images/initiatives/outreach-7.jpg',
+      '/images/initiatives/outreach-8.jpg',
+      '/images/initiatives/outreach-9.jpg',
+      '/images/initiatives/outreach-10.jpg',
+      '/images/initiatives/outreach-11.jpg',
+      '/images/initiatives/outreach-12.jpg',
+      '/images/initiatives/outreach-13.jpg',
+      '/images/initiatives/outreach-14.jpg',
+      '/images/initiatives/outreach-15.jpg'
     ]
   }
 ];
 
 export default function MomentsGallerySection() {
   // Staggered image index per card so each photo card changes gracefully over time
-  const [cardIndices, setCardIndices] = useState<number[]>([0, 0, 0, 0, 0, 0]);
+  const [cardIndices, setCardIndices] = useState<number[]>([0, 0, 0, 0]);
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
   useEffect(() => {
@@ -191,14 +201,11 @@ export default function MomentsGallerySection() {
                     ))}
                   </div>
 
-                  {/* Bottom Left Gold Badge + White Serif Title */}
+                  {/* Bottom Left Gold Badge */}
                   <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 z-10">
-                    <span className="inline-block bg-[#D6AD60] text-[#0B1B38] text-[9px] sm:text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-full shadow-sm mb-2">
+                    <span className="inline-block bg-[#D6AD60] text-[#0B1B38] text-[9px] sm:text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-full shadow-sm">
                       {card.badge}
                     </span>
-                    <h3 className="font-serif text-sm sm:text-base font-bold text-white leading-snug group-hover:text-[#D6AD60] transition-colors">
-                      {card.title}
-                    </h3>
                   </div>
                 </Link>
               </ScrollReveal>

@@ -26,9 +26,6 @@ export const metadata: Metadata = {
     'Bhubaneswar NGO'
   ],
   authors: [{ name: 'Dinabandhu Foundation' }],
-  icons: {
-    icon: '/images/logo.png',
-  }
 };
 
 export default function RootLayout({
