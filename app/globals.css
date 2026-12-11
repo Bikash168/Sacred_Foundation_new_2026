@@ -1,0 +1,277 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: Calibri, "Myriad Pro", "Segoe UI", sans-serif;
+  }
+}
+
+:root {
+  /* 2-Color Combination from User Reference: */
+  /* Color 1: Deep Terracotta Maroon (Door: #6b3a33) */
+  --primary-terracotta: #6b3a33;
+  --primary-dark: #321511;
+  --primary-accent: #985145;
+
+  /* Color 2: Warm Cream Linen (Wall: #c5beb6 / #faf7f2) */
+  --bg-cream: #fcfaf7;
+  --surface-cream: #f6f0e8;
+  --border-cream: #e5dacd;
+  --text-charcoal: #2a2220;
+}
+
+body {
+  color: var(--text-charcoal);
+  background-color: var(--bg-cream);
+  font-family: Calibri, "Myriad Pro", "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar matching terracotta & cream */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4efea;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5beb6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b3a33;
+}
+
+/* Custom Shape Classes - moving beyond repetitive rectangle cards */
+.shape-leaf-emerald {
+  border-radius: 3.5rem 0.75rem 3.5rem 0.75rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.shape-leaf-emerald:hover {
+  border-radius: 0.75rem 3.5rem 0.75rem 3.5rem;
+}
+
+.shape-leaf-blue {
+  border-radius: 0.75rem 3.5rem 0.75rem 3.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.shape-leaf-blue:hover {
+  border-radius: 3.5rem 0.75rem 3.5rem 0.75rem;
+}
+
+.shape-shield {
+  border-radius: 3rem 1rem 3rem 1rem;
+}
+
+.shape-hex-tag {
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+}
+
+.shape-chamfered {
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+}
+
+.shape-ticket-stub {
+  background: radial-gradient(circle at 0 50%, transparent 12px, white 13px),
+              radial-gradient(circle at 100% 50%, transparent 12px, white 13px);
+  background-size: 51% 100%;
+  background-position: 0 0, 100% 0;
+  background-repeat: no-repeat;
+}
+
+.shape-capsule {
+  border-radius: 9999px;
+}
+
+.shape-scalloped {
+  border-radius: 2.5rem 0.5rem 2.5rem 0.5rem;
+}
+
+.shape-scroll-arch {
+  border-radius: 2rem 2rem 0.5rem 0.5rem;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+}
+
+/* Wave & Asymmetric Section Dividers */
+.wave-divider-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+.wave-divider-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+/* Gradient shimmer border */
+.animated-gradient-border {
+  position: relative;
+  background: linear-gradient(60deg, #3b82f6, #10b981, #f59e0b, #3b82f6);
+  background-size: 300% 300%;
+  animation: shimmer 6s ease infinite;
+}
+
+/* Scroll reveal utility states */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gradient-header {
+  background: linear-gradient(135deg, #1e3a8a 0%, #172554 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* Smooth continuous horizontal ribbon marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+/* Modern Section Background Textures */
+.bg-texture-dots-light {
+  background-image: radial-gradient(rgba(11, 27, 56, 0.065) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.bg-texture-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(25, 59, 138, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(25, 59, 138, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-texture-diagonal-light {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(214, 173, 96, 0.045),
+    rgba(214, 173, 96, 0.045) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+}
+
+.bg-texture-dark-grid {
+  background-image:
+    radial-gradient(rgba(214, 173, 96, 0.12) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px, 56px 56px, 56px 56px;
+}
+
+.bg-texture-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Smooth Modern Micro-Animations */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 7s ease-out forwards;
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+@keyframes shineSweep {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: translateX(-120%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-shine:hover::after {
+  animation: shineSweep 0.75s ease-out;
+}
+
+/* Distinct Architectural Card Shapes */
+.shape-chamfer-tr {
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%);
+}
+
+.shape-chamfer-bl-tr {
+  clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px);
+}
+
+/* Hide scrollbars cleanly inside horizontal pill strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
