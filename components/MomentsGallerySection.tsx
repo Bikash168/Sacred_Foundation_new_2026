@@ -147,8 +147,8 @@ export default function MomentsGallerySection() {
           </div>
         </ScrollReveal>
 
-        {/* 6 Full-Bleed Rotating Photo Cards in Distinct Mosaic Silhouettes */}
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {/* 4 Full-Bleed Rotating Photo Cards in 2x2 Mosaic Grid */}
+        <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
           {MOMENT_CARDS.map((card, cardIdx) => {
             const activePhotoIdx = cardIndices[cardIdx];
             const mosaicShapes = [
