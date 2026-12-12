@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -28,7 +28,7 @@ const CORE_VALUES = [
     num: '02',
     title: 'Inclusive Progress',
     description:
-      'Equal access to world-standard opportunities for rural women, tribal youth, coastal communities, and underprivileged familiesâ€”training men and women side by side.',
+      'Equal access to world-standard opportunities for rural women, tribal youth, coastal communities, and underprivileged families—training men and women side by side.',
     icon: HeartHandshake,
     accent: '#D6AD60',
   },
@@ -70,9 +70,9 @@ export default function CoreValuesPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US â€¢ CORE VALUES"
+        eyebrow="ABOUT US • CORE VALUES"
         title="Principles That Guide Every Classroom, Clinic & Village Program"
-        subtitle="Built on Dr. B. B. Panigrahi, IRS (Retd.)â€™s ethos of honesty, hard work, aggressive positive thinking, and transparent social stewardship."
+        subtitle="Built on Dr. B. B. Panigrahi, IRS (Retd.)’s ethos of honesty, hard work, aggressive positive thinking, and transparent social stewardship."
         bottomShape="peaks"
         bottomColor="#ffffff"
       />

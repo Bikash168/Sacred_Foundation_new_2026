@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -15,7 +15,7 @@ const INSTITUTIONS = [
     tag: 'Higher & Technical Education',
     name: 'Trident Academy of Technology',
     role: 'Flagship College Under the Trust (Bhubaneswar)',
-    desc: 'Offering AICTE-approved and BPUT-affiliated undergraduate and postgraduate programs in Engineering, Biotechnology, Computer Applications, and Managementâ€”having produced over 10,000 professionals over two decades.',
+    desc: 'Offering AICTE-approved and BPUT-affiliated undergraduate and postgraduate programs in Engineering, Biotechnology, Computer Applications, and Management—having produced over 10,000 professionals over two decades.',
     highlights: [
       '10,000+ Technical & Professional Alumni Network',
       'Pioneer in Biotechnology Education in Odisha',
@@ -41,7 +41,7 @@ const INSTITUTIONS = [
     tag: 'CSR Apex Integrator',
     name: 'Indevin',
     role: 'Social Re-Engineering & Transparent CSR Execution Vertical',
-    desc: 'Conceptualised under Smt. Smitarani Panigrahiâ€™s leadership, Indevin serves as an accountable apex partner for corporate CSR deploymentâ€”executing village health camps, watershed initiatives, and climate afforestation with audited impact.',
+    desc: 'Conceptualised under Smt. Smitarani Panigrahi’s leadership, Indevin serves as an accountable apex partner for corporate CSR deployment—executing village health camps, watershed initiatives, and climate afforestation with audited impact.',
     highlights: [
       'Audited CSR Project Design & Compliance Reporting',
       'Mobile Preventive Healthcare & Safe Water Programs',
@@ -73,7 +73,7 @@ export default function PartnerInstitutionsPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="WHERE WE WORK â€¢ PARTNER INSTITUTIONS"
+        eyebrow="WHERE WE WORK • PARTNER INSTITUTIONS"
         title="Partner Institutions & Institutional Synergy"
         subtitle="Higher education, vocational skilling, and transparent corporate CSR execution working together as one unified ecosystem across Odisha."
         bottomShape="step-gold"

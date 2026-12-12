@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -11,7 +11,7 @@ export default function LegalStatusPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US â€¢ LEGAL STATUS & REGISTRATIONS"
+        eyebrow="ABOUT US • LEGAL STATUS & REGISTRATIONS"
         title="Statutory Constitution, Trust Registration & Tax Exemptions"
         subtitle="Registered under the Indian Trust Act, 1882 at Bhubaneswar and certified under Sections 12AA and 80G of the Indian Income-tax Act, 1961."
         bottomShape="step-gold"

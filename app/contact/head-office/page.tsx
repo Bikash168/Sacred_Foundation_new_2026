@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -14,9 +14,9 @@ export default function HeadOfficePage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="CONTACT US â€¢ HEAD OFFICE"
+        eyebrow="CONTACT US • HEAD OFFICE"
         title="Bhubaneswar Central Headquarters & Registered Trust Office"
-        subtitle="Administrative home of Dinabandhu Foundation since 2022â€”coordinating technical education, Indevin CSR operations, and 10 district field teams across Odisha."
+        subtitle="Administrative home of Dinabandhu Foundation since 2022—coordinating technical education, Indevin CSR operations, and 10 district field teams across Odisha."
         bottomShape="step-gold"
         bottomColor="#ffffff"
       />
@@ -30,7 +30,7 @@ export default function HeadOfficePage() {
                 <div className="flex items-center gap-3">
                   <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
                   <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#9A7B3E] uppercase">
-                    CENTRAL SECRETARIAT â€¢ KHORDHA
+                    CENTRAL SECRETARIAT • KHORDHA
                   </span>
                 </div>
                 <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] leading-tight mt-2">
@@ -70,7 +70,7 @@ export default function HeadOfficePage() {
                     <div>
                       <dt className="font-bold text-[#0B1B38]">Telephone &amp; Email</dt>
                       <dd className="text-slate-600">
-                        {FOUNDATION_META.phone} â€¢{' '}
+                        {FOUNDATION_META.phone} •{' '}
                         <a
                           href={`mailto:${FOUNDATION_META.email}`}
                           className="text-[#193B8A] font-semibold hover:underline"

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -41,7 +41,7 @@ const LEADERSHIP_PROFILES = [
     credentials: [
       '35 Years IRS Career',
       'Ph.D. in Business Administration',
-      'PG Solid State Physics â€¢ LL.B.',
+      'PG Solid State Physics • LL.B.',
       'Pro-Bono Chief Mentor & CEO',
     ],
   },
@@ -86,7 +86,7 @@ const AREAS_OF_WORK = [
   },
   {
     num: '04',
-    title: 'Womenâ€™s Empowerment',
+    title: 'Women’s Empowerment',
     desc: 'Supporting the socio-economic empowerment of women.',
     icon: Users,
   },
@@ -164,31 +164,31 @@ const TEAM_UNITS = [
 
 const ANNUAL_REPORTS = [
   {
-    title: 'Annual Audited Report 2025â€“26',
+    title: 'Annual Audited Report 2025–26',
     type: 'Statutory Report',
     period: 'FY 2025-26',
-    size: '2.4 MB â€¢ PDF',
+    size: '2.4 MB • PDF',
     desc: 'Comprehensive financial statements, 12AA & 80G compliance audit, governance report, and beneficiary reach across 10 Odisha districts.',
   },
   {
     title: 'Impact Assessment Report: Green Skills & Youth Livelihoods',
     type: 'Impact Report',
-    period: '2024â€“2026',
-    size: '3.8 MB â€¢ PDF',
+    period: '2024–2026',
+    size: '3.8 MB • PDF',
     desc: 'Detailed analysis of 2,000+ trained youth, employment linkages, income upliftment data, and UN SDG alignment.',
   },
   {
     title: 'Grassroots Health & Water Screening Report',
     type: 'Field Study',
-    period: '2025â€“2026',
-    size: '1.9 MB â€¢ PDF',
+    period: '2025–2026',
+    size: '1.9 MB • PDF',
     desc: 'Findings from mobile preventive clinics in Ganjam, Koraput and Puri on seasonal water-borne diseases and community nutrition.',
   },
   {
     title: 'Indevin CSR Apex Portfolio & Corporate Partnership Guide',
     type: 'CSR Deck',
     period: 'Current Edition',
-    size: '4.1 MB â€¢ PDF',
+    size: '4.1 MB • PDF',
     desc: 'Guidelines for corporate donors, CSR project matrices, monitoring methodologies, and tax-exemption mechanisms.',
   },
 ];
@@ -688,7 +688,7 @@ export default function AboutPage() {
                       {rep.type}
                     </span>
                     <span className="text-xs font-mono text-slate-500">{rep.period}</span>
-                    <span className="text-[11px] font-mono text-slate-400">â€¢ {rep.size}</span>
+                    <span className="text-[11px] font-mono text-slate-400">• {rep.size}</span>
                   </div>
                   <h3 className="font-serif text-base sm:text-lg font-bold text-[#0B1B38]">
                     {rep.title}

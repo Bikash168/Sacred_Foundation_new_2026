@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -12,7 +12,7 @@ export default function OurFounderPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US â€¢ OUR FOUNDER & INSPIRATION"
+        eyebrow="ABOUT US • OUR FOUNDER & INSPIRATION"
         title="Dr. B. B. Panigrahi, IRS (Retd.)"
         subtitle="A Commonwealth Scholar from coastal Bhadrak whose lifelong devotion to education inspired Dr. B. B. Panigrahi, IRS (Retd.) to establish Dinabandhu Foundation in 2022."
         bottomShape="step-gold"
@@ -32,7 +32,7 @@ export default function OurFounderPage() {
           <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed max-w-3xl mx-auto">
             In 2022, Dr. B. B. Panigrahi, IRS (Retd.) conceptualised Dinabandhu Foundation for
             Educational Research and Socio Economic Development as a living
-            tribute to her late husband&rsquo;s idealsâ€”appointing Dr. B. B.
+            tribute to her late husband&rsquo;s ideals—appointing Dr. B. B.
             Panigrahi and Mrs. Smita Panigrahi as trustees to carry forward his
             commitment to quality education, livelihoods, and community service.
           </p>

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -65,7 +65,7 @@ const NAV_ITEMS: NavItem[] = [
       {
         label: 'Legal Status & Registrations',
         href: '/about/legal-status',
-        description: 'Indian Trust Act 1882 â€¢ 12AA & 80G Certified',
+        description: 'Indian Trust Act 1882 • 12AA & 80G Certified',
       },
       {
         label: 'Annual Reports',
@@ -385,11 +385,11 @@ export default function Navbar() {
               <Link
                 href="/"
                 className="flex items-center min-w-0 group"
-                aria-label="SACRED Foundation â€” Dinabandhu Foundation Home"
+                aria-label="SACRED Foundation — Dinabandhu Foundation Home"
               >
                 <Image
                   src={isTransparent ? '/images/logo-white.png' : '/images/logo.png'}
-                  alt="SACRED Foundation â€” Odisha's climate champion"
+                  alt="SACRED Foundation — Odisha's climate champion"
                   width={220}
                   height={80}
                   className="h-11 sm:h-12 lg:h-14 xl:h-[60px] w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03] drop-shadow-sm"
@@ -676,7 +676,7 @@ export default function Navbar() {
             </p>
             <p className="flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-[#0504A5] flex-shrink-0" />
-              <span>Monâ€“Sat | 10:00 AM â€“ 6:00 PM IST</span>
+              <span>Mon–Sat | 10:00 AM – 6:00 PM IST</span>
             </p>
           </div>
 

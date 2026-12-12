@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -38,7 +38,7 @@ export default function OdishaPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="WHERE WE WORK â€¢ ODISHA"
+        eyebrow="WHERE WE WORK • ODISHA"
         title="Odisha: Statewide Grassroots Footprint"
         subtitle="Headquartered in Bhubaneswar since 2022, Dinabandhu Foundation bridges coastal deltas, industrial belts, tribal highlands, and western drylands across 10 districts of Odisha."
         bottomShape="step-gold"
@@ -91,7 +91,7 @@ export default function OdishaPage() {
                   From Bhadrak&rsquo;s Heritage Coast to Koraput&rsquo;s Tribal Highlands
                 </h2>
                 <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed pt-2">
-                  Odisha encompasses diverse ecological and socio-economic realitiesâ€”from
+                  Odisha encompasses diverse ecological and socio-economic realities—from
                   cyclone-prone coastal river deltas to rain-fed western drylands and forested
                   southern highlands. Dinabandhu Foundation designs localized interventions tailored
                   to each district&rsquo;s climate vulnerabilities, livelihood traditions, and health gaps.

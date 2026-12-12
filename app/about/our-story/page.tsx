@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -10,7 +10,7 @@ import SectionDivider from '@/components/SectionDivider';
 
 const MILESTONES = [
   {
-    year: '1917â€“1997',
+    year: '1917–1997',
     title: 'The Inspiration: Dr. B. B. Panigrahi, IRS (Retd.)',
     desc: 'Born in humble circumstances in Bhadrak, Odisha, Dr. B. B. Panigrahi, IRS (Retd.) overcame early parental loss to earn a Commonwealth Scholarship (1946) to the University of Leeds, UK, and pioneered primary, secondary, and adult education in coastal Odisha.',
   },
@@ -35,7 +35,7 @@ export default function OurStoryPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US â€¢ OUR STORY"
+        eyebrow="ABOUT US • OUR STORY"
         title="Our Story: Conceptualised in 2022 for Educational & Social Progress"
         subtitle="From a coastal village school vision in Bhadrak to empowering 10,000+ community members and graduates across 10 districts of Odisha."
         bottomShape="wave"

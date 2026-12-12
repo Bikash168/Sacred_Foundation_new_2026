@@ -1,4 +1,4 @@
-﻿export interface FocusArea {
+export interface FocusArea {
   number: string;
   title: string;
   tagline: string;
@@ -83,15 +83,15 @@ export const FOUNDATION_META = {
   name: "Dinabandhu Foundation",
   fullName: "Dinabandhu Foundation for Educational Research and Socio Economic Development",
   established: 2022,
-  headquarters: "Plot No. â€“ F2, Chandaka Industrial Estate, Chandrasekharpur, Bhubaneswar â€“ 24, Odisha, India - 751024.",
+  headquarters: "Plot No. – F2, Chandaka Industrial Estate, Chandrasekharpur, Bhubaneswar – 24, Odisha, India - 751024.",
   tagline: "Nurturing Healthy Communities, Resilient Ecosystems & Skilled Lives",
   subTagline: "Founded by Dr. B. B. Panigrahi, IRS (Retd.) in memory of Dr. B. B. Panigrahi, IRS (Retd.) to bridge world-standard education with grassroots socio-economic empowerment across Health, Environment, and Skill Development.",
   email: "info@sacred.foundation",
   phone: "+91-9438331744",
-  hours: "Monday â€“ Saturday | 10:00 AM â€“ 6:00 PM IST",
-  address: "Plot No. â€“ F2, Chandaka Industrial Estate, Chandrasekharpur, Bhubaneswar â€“ 24, Odisha, India - 751024.",
+  hours: "Monday – Saturday | 10:00 AM – 6:00 PM IST",
+  address: "Plot No. – F2, Chandaka Industrial Estate, Chandrasekharpur, Bhubaneswar – 24, Odisha, India - 751024.",
   certifications: [
-    { title: "Registered Trust (2022)", desc: "Indian Trust Act 1882 â€¢ Bhubaneswar Registration" },
+    { title: "Registered Trust (2022)", desc: "Indian Trust Act 1882 • Bhubaneswar Registration" },
     { title: "12AA Certified", desc: "Indian Income Tax Act 1961 Tax-Exempt Status" },
     { title: "80G Certified", desc: "50% Tax Deduction on Corporate & Individual Donations" },
     { title: "CSR Apex Integrator", desc: "Transparent, Audited Grassroots Fund Implementation" },
@@ -110,8 +110,8 @@ export const FOUNDATION_META = {
 export const FOUNDER_HERITAGE = {
   founder: "Dr. B. B. Panigrahi, IRS (Retd.)",
   tributeTo: "Dr. B. B. Panigrahi, IRS (Retd.)",
-  lifespan: "1917â€“1997",
-  story: "Dinabandhu Foundation was conceptualised and founded by Dr. B. B. Panigrahi, IRS (Retd.) in the memory of her late husband Mr. Dr. B. B. Panigrahi, IRS (Retd.) in 2022. Mr. Panigrahi came from an extremely humble background in the district of Bhadrak in coastal Odisha, India. He was extremely passionate about getting educated to the highest level, although he had lost his parents in early childhood. His determination eventually enabled him to acquire a Masterâ€™s Degree in Education from Patna University and then another Masterâ€™s Degree in Education from the University of Leeds in the United Kingdom as a Commonwealth Scholar in 1946. He spent his career in educational administration, championing primary, secondary, and adult education, and establishing a benchmark school in his native village.",
+  lifespan: "1917–1997",
+  story: "Dinabandhu Foundation was conceptualised and founded by Dr. B. B. Panigrahi, IRS (Retd.) in the memory of her late husband Mr. Dr. B. B. Panigrahi, IRS (Retd.) in 2022. Mr. Panigrahi came from an extremely humble background in the district of Bhadrak in coastal Odisha, India. He was extremely passionate about getting educated to the highest level, although he had lost his parents in early childhood. His determination eventually enabled him to acquire a Master’s Degree in Education from Patna University and then another Master’s Degree in Education from the University of Leeds in the United Kingdom as a Commonwealth Scholar in 1946. He spent his career in educational administration, championing primary, secondary, and adult education, and establishing a benchmark school in his native village.",
   coreValues: [
     { title: "Educational Excellence", desc: "Delivering world-standard education that equips youth with knowledge and analytical capabilities." },
     { title: "Grassroots Empathy", desc: "Extending social welfare and preventive interventions to the most marginalized rural communities." },
@@ -249,7 +249,7 @@ export const PILLARS: Pillar[] = [
     pillarNumber: "02",
     shortDesc: "Promoting environmental responsibility and sustainable practices to protect natural resources, restore ecosystems, and build climate resilience.",
     mission: "To inspire and enable communities to protect natural resources, reduce waste, conserve water, restore green spaces, and adopt sustainable practices for a healthier planet.",
-    vision: "A future where communities live in harmony with natureâ€”where clean air, safe water, healthy soil, thriving biodiversity, and climate resilience are protected for present and future generations.",
+    vision: "A future where communities live in harmony with nature—where clean air, safe water, healthy soil, thriving biodiversity, and climate resilience are protected for present and future generations.",
     accentColor: "emerald",
     badgeBg: "bg-emerald-50 text-emerald-700 border-emerald-200",
     focusAreas: [
@@ -262,7 +262,7 @@ export const PILLARS: Pillar[] = [
       {
         number: "02",
         title: "Climate Change Awareness",
-        tagline: "Understanding local climate risksâ€”heatwaves, floods, and droughtsâ€”and reducing emissions.",
+        tagline: "Understanding local climate risks—heatwaves, floods, and droughts—and reducing emissions.",
         initiatives: ["Climate-awareness workshops in schools & communities", "Energy-efficient appliances & LED lighting campaigns", "Low-carbon lifestyle, transport & composting promotion", "Local climate-resilience preparedness guidance"]
       },
       {
@@ -309,7 +309,7 @@ export const PILLARS: Pillar[] = [
     pillarNumber: "03",
     shortDesc: "Building practical skills, strengthening capabilities, and creating dignified, sustainable livelihood opportunities for youth, women, and underserved communities.",
     mission: "To equip individuals with practical skills, digital knowledge, entrepreneurial capability, and career guidance so they can access dignified work, build sustainable livelihoods, and improve their quality of life.",
-    vision: "A society where every person has the opportunity to learn, earn, grow, and contributeâ€”regardless of gender, background, location, or economic circumstance.",
+    vision: "A society where every person has the opportunity to learn, earn, grow, and contribute—regardless of gender, background, location, or economic circumstance.",
     accentColor: "amber",
     badgeBg: "bg-amber-50 text-amber-800 border-amber-200",
     focusAreas: [
@@ -340,7 +340,7 @@ export const PILLARS: Pillar[] = [
       {
         number: "05",
         title: "Women Empowerment Through Skills",
-        tagline: "Strengthening womenâ€™s economic independence, confidence, and community leadership.",
+        tagline: "Strengthening women’s economic independence, confidence, and community leadership.",
         initiatives: ["Flexible, local-language vocational & digital training", "Self-Help Group (SHG) & home-based enterprise support", "Financial literacy, savings, budgeting & digital payments", "Market exhibitions & successful women-mentor networks"]
       },
       {
