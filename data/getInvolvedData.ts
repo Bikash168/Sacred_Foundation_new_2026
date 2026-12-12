@@ -1,4 +1,4 @@
-export type GetInvolvedPathwayId =
+﻿export type GetInvolvedPathwayId =
   | 'volunteer'
   | 'corporate-csr-partnership'
   | 'collaborate'
@@ -41,7 +41,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     id: 'volunteer',
     href: '/get-involved/volunteer',
     navLabel: 'Volunteer',
-    eyebrow: 'GET INVOLVED • VOLUNTEER ON GROUND',
+    eyebrow: 'GET INVOLVED â€¢ VOLUNTEER ON GROUND',
     title: 'Volunteer With Rural & Coastal Odisha Communities',
     subtitle:
       'Contribute your time, skills, and empathy alongside our field staff in mobile preventive health camps, native tree plantations, water-testing drives, and youth mentoring.',
@@ -74,7 +74,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
       {
         title: 'Youth Skill & Digital Mentorship',
         desc: 'Coach DDU-GKY and PMKVY trainees at SkillEM centers in spoken English, digital tools, and interview readiness.',
-        commitment: '2–6 Hours / Week',
+        commitment: '2â€“6 Hours / Week',
       },
     ],
     benefits: [
@@ -87,14 +87,14 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     id: 'corporate-csr-partnership',
     href: '/get-involved/corporate-csr-partnership',
     navLabel: 'Corporate CSR Partnership',
-    eyebrow: 'GET INVOLVED • CORPORATE CSR PARTNERSHIP',
+    eyebrow: 'GET INVOLVED â€¢ CORPORATE CSR PARTNERSHIP',
     title: 'Corporate CSR Partnerships Under Schedule VII',
     subtitle:
       'Deploy statutory corporate CSR mandates seamlessly across Odisha with Section 12AA & 80G tax compliance, audited utilization certificates, and Indevin apex field execution.',
     badge: '12AA & 80G Certified',
     sectionHeading: 'Transparent CSR Apex Integration via Indevin',
     sectionDescription:
-      'Registered since 1999 under the Indian Trust Act 1882, Dinabandhu Foundation executes end-to-end district programs with baseline surveys, geo-tagged monitoring, and academic backing from Trident Academy of Technology.',
+      'Registered since 2022 under the Indian Trust Act 1882, Dinabandhu Foundation executes end-to-end district programs with baseline surveys, geo-tagged monitoring, and academic backing from Trident Academy of Technology.',
     image: '/images/initiatives/bput-research-conclave.jpg',
     imageAlt: 'Bhubaneswar Tech Campus and CSR Coordination Infrastructure',
     formTitle: 'Initiate a Corporate CSR Partnership Inquiry',
@@ -139,7 +139,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     id: 'collaborate',
     href: '/get-involved/collaborate',
     navLabel: 'Collaborate / Partner With Us',
-    eyebrow: 'GET INVOLVED • COLLABORATE & INSTITUTIONAL ALLIANCE',
+    eyebrow: 'GET INVOLVED â€¢ COLLABORATE & INSTITUTIONAL ALLIANCE',
     title: 'Collaborate & Partner With Dinabandhu Foundation',
     subtitle:
       'Join hands as an academic institution, NGO, government department, or technical network to co-design training curricula, field research, and community upliftment.',
@@ -187,14 +187,14 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     id: 'fundraise',
     href: '/get-involved/fundraise',
     navLabel: 'Fundraise For Us',
-    eyebrow: 'GET INVOLVED • FUNDRAISE FOR ODISHA',
+    eyebrow: 'GET INVOLVED â€¢ FUNDRAISE FOR ODISHA',
     title: 'Fundraise for Village Clinics, Green Skills & Women SHGs',
     subtitle:
-      'Rally your workplace, alumni chapter, community network, or personal milestones to fund tangible grassroots equipment and scholarships—backed by 80G tax benefits.',
+      'Rally your workplace, alumni chapter, community network, or personal milestones to fund tangible grassroots equipment and scholarshipsâ€”backed by 80G tax benefits.',
     badge: 'Tax-Deductible Impact',
     sectionHeading: 'High-Leverage Grassroots Campaigns You Can Champion',
     sectionDescription:
-      'Every rupee mobilized goes directly toward measurable village outcomes—from solar repair toolkits for rural youth to kitchen-garden seeds and diagnostic test kits.',
+      'Every rupee mobilized goes directly toward measurable village outcomesâ€”from solar repair toolkits for rural youth to kitchen-garden seeds and diagnostic test kits.',
     image: '/images/initiatives/odisha-womens-conclave.jpg',
     imageAlt: 'Women empowerment and community fundraising impact in Odisha',
     formTitle: 'Start a Fundraising Campaign With Us',
@@ -216,7 +216,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
       },
       {
         title: 'Employee Workplace Matching Campaigns',
-        desc: 'Organize payroll-giving or wellness challenges in support of Odisha’s remote rural & tribal clinics.',
+        desc: 'Organize payroll-giving or wellness challenges in support of Odishaâ€™s remote rural & tribal clinics.',
         commitment: 'Team Campaign',
       },
       {
@@ -235,7 +235,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     id: 'internship',
     href: '/get-involved/internship',
     navLabel: 'Internship',
-    eyebrow: 'GET INVOLVED • STUDENT INTERNSHIP PROGRAM',
+    eyebrow: 'GET INVOLVED â€¢ STUDENT INTERNSHIP PROGRAM',
     title: 'Student Internships Across Social Impact, Tech & Ecology',
     subtitle:
       'Gain hands-on experiential learning alongside our Bhubaneswar headquarters, SkillEM training hubs, and Indevin village teams in public health, engineering, MSW, and climate action.',
@@ -247,7 +247,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     imageAlt: 'Student and youth learning at Dinabandhu Foundation training center',
     formTitle: 'Apply for a Foundation Internship',
     formOrgLabel: 'College / University & Degree Program *',
-    formOrgPlaceholder: 'e.g., MSW / B.Tech / MPH — University Name',
+    formOrgPlaceholder: 'e.g., MSW / B.Tech / MPH â€” University Name',
     defaultInterest: 'Rural Field Research & Impact Documentation',
     interestOptions: [
       'Rural Field Research & Impact Documentation',
@@ -260,17 +260,17 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
       {
         title: 'Field Research & Impact Evaluation',
         desc: 'Conduct baseline-endline household surveys, SHG interviews, and evidence documentation across Odisha districts.',
-        commitment: '4–12 Weeks (Field + Desk)',
+        commitment: '4â€“12 Weeks (Field + Desk)',
       },
       {
         title: 'Public Health & Environmental Testing',
         desc: 'Assist mobile clinic outreach and technical water/soil sampling alongside Trident & Indevin specialists.',
-        commitment: '6–8 Weeks (Summer / Winter)',
+        commitment: '6â€“8 Weeks (Summer / Winter)',
       },
       {
         title: 'CSR Analytics & Social Storytelling',
         desc: 'Compile district progress dashboards, SDG reports, and multimedia grassroots stories from field visits.',
-        commitment: '4–10 Weeks (Hybrid)',
+        commitment: '4â€“10 Weeks (Hybrid)',
       },
     ],
     benefits: [

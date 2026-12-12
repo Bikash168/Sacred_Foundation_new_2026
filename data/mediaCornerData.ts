@@ -1,4 +1,4 @@
-export interface NewsDispatch {
+﻿export interface NewsDispatch {
   id: string;
   date: string;
   category: string;
@@ -94,7 +94,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
   {
     id: 'green-skilling-conclave',
     title: 'Odisha Green Skilling Conclave 2026',
-    date: 'Upcoming • December 12, 2026',
+    date: 'Upcoming â€¢ December 12, 2026',
     location: 'Bhubaneswar Campus, Khordha',
     desc: 'Annual symposium bringing together industry leaders, clean energy enterprises, faculty mentors, and 500 vocational trainees.',
     type: 'Conference',
@@ -132,7 +132,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
 export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
   {
     id: 'vid-solar-skill',
-    title: 'Green Skills in Action: Rural Youth Building Odisha’s Clean Energy Workforce',
+    title: 'Green Skills in Action: Rural Youth Building Odishaâ€™s Clean Energy Workforce',
     category: 'Green Skills',
     duration: '04:15',
     location: 'Bhadrak & Khordha',
@@ -161,13 +161,13 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
     thumbnail: '/images/initiatives/polyhouse-organic.jpg',
   },
   {
-    id: 'vid-legacy-1999',
+    id: 'vid-legacy-2022',
     title: '27+ Years of Dinabandhu Foundation: Education to Grassroots Empowerment',
     category: 'Institutional',
     duration: '06:20',
     location: 'Bhubaneswar, Odisha',
     summary:
-      'Tracing the Foundation’s journey from Mrs. Shovana Devi’s 1999 vision in memory of Sri Dinabandhu Panigrahi to 10,000+ lives touched.',
+      'Tracing the Foundationâ€™s journey from Dr. B. B. Panigrahi, IRS (Retd.)â€™s 2022 vision in memory of Dr. B. B. Panigrahi, IRS (Retd.) to 10,000+ lives touched.',
     thumbnail: '/images/initiatives/plastic-free-meeting.jpg',
   },
 ];
@@ -175,21 +175,21 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
 export const PRESS_HIGHLIGHTS: PressHighlight[] = [
   {
     id: 'press-1',
-    publication: 'Regional Development Desk • Odisha',
+    publication: 'Regional Development Desk â€¢ Odisha',
     date: 'November 2026',
     category: 'Skill Development',
     headline: '2,000+ Rural Youth Certified in Green & Renewable Energy Trades Across Coastal Odisha',
     summary:
-      'Coverage spotlighting SkillEM’s practical transition from classroom training in Bhadrak and Bhubaneswar to local micro-entrepreneurship.',
+      'Coverage spotlighting SkillEMâ€™s practical transition from classroom training in Bhadrak and Bhubaneswar to local micro-entrepreneurship.',
   },
   {
     id: 'press-2',
-    publication: 'CSR & Governance Brief • Eastern India',
+    publication: 'CSR & Governance Brief â€¢ Eastern India',
     date: 'August 2026',
     category: 'Corporate CSR',
     headline: 'Indevin Highlighted for Audited Schedule VII CSR Execution Across 200+ Villages',
     summary:
-      'Recognition of Dinabandhu Foundation’s Section 12AA & 80G accountability framework linking higher technical academia with rural outreach.',
+      'Recognition of Dinabandhu Foundationâ€™s Section 12AA & 80G accountability framework linking higher technical academia with rural outreach.',
   },
   {
     id: 'press-3',

@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+﻿import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -11,8 +11,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "SACRED Foundation • Dinabandhu Foundation | Odisha's Climate Champion",
-  description: 'Nurturing Healthy Communities, Resilient Ecosystems & Skilled Lives. Registered Trust (1999) under Indian Trust Act 1882, Section 12AA & 80G Certified.',
+  title: "SACRED Foundation â€¢ Dinabandhu Foundation | Odisha's Climate Champion",
+  description: 'Nurturing Healthy Communities, Resilient Ecosystems & Skilled Lives. Registered Trust (2022) under Indian Trust Act 1882, Section 12AA & 80G Certified.',
   keywords: [
     'Dinabandhu Foundation',
     'Odisha NGO',

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import { Award, ShieldCheck, HeartHandshake, Clock } from 'lucide-react';
@@ -8,8 +8,8 @@ export default function TrustBadges() {
   const badges = [
     {
       icon: Award,
-      title: 'Registered Trust (1999)',
-      subtitle: 'Indian Trust Act 1882 • Bhubaneswar',
+      title: 'Registered Trust (2022)',
+      subtitle: 'Indian Trust Act 1882 â€¢ Bhubaneswar',
       color: 'text-[#193B8A] bg-blue-50 border-blue-200',
       shape: 'rounded-tl-2xl rounded-br-2xl rounded-tr-md rounded-bl-md border-t-[#193B8A]'
     },

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 
@@ -10,7 +10,7 @@ const RIBBON_ITEMS = [
   '10,000+ GRADUATES PRODUCED',
   '10,000+ LIVES IMPACTED',
   'CSR APEX INTEGRATOR',
-  'REGISTERED TRUST (1999)',
+  'REGISTERED TRUST (2022)',
   '12AA & 80G CERTIFIED'
 ];
 

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -41,7 +41,7 @@ const LEADERSHIP_PROFILES = [
     credentials: [
       '35 Years IRS Career',
       'Ph.D. in Business Administration',
-      'PG Solid State Physics • LL.B.',
+      'PG Solid State Physics â€¢ LL.B.',
       'Pro-Bono Chief Mentor & CEO',
     ],
   },
@@ -86,7 +86,7 @@ const AREAS_OF_WORK = [
   },
   {
     num: '04',
-    title: 'Women’s Empowerment',
+    title: 'Womenâ€™s Empowerment',
     desc: 'Supporting the socio-economic empowerment of women.',
     icon: Users,
   },
@@ -164,31 +164,31 @@ const TEAM_UNITS = [
 
 const ANNUAL_REPORTS = [
   {
-    title: 'Annual Audited Report 2025–26',
+    title: 'Annual Audited Report 2025â€“26',
     type: 'Statutory Report',
     period: 'FY 2025-26',
-    size: '2.4 MB • PDF',
+    size: '2.4 MB â€¢ PDF',
     desc: 'Comprehensive financial statements, 12AA & 80G compliance audit, governance report, and beneficiary reach across 10 Odisha districts.',
   },
   {
     title: 'Impact Assessment Report: Green Skills & Youth Livelihoods',
     type: 'Impact Report',
-    period: '2024–2026',
-    size: '3.8 MB • PDF',
+    period: '2024â€“2026',
+    size: '3.8 MB â€¢ PDF',
     desc: 'Detailed analysis of 2,000+ trained youth, employment linkages, income upliftment data, and UN SDG alignment.',
   },
   {
     title: 'Grassroots Health & Water Screening Report',
     type: 'Field Study',
-    period: '2025–2026',
-    size: '1.9 MB • PDF',
+    period: '2025â€“2026',
+    size: '1.9 MB â€¢ PDF',
     desc: 'Findings from mobile preventive clinics in Ganjam, Koraput and Puri on seasonal water-borne diseases and community nutrition.',
   },
   {
     title: 'Indevin CSR Apex Portfolio & Corporate Partnership Guide',
     type: 'CSR Deck',
     period: 'Current Edition',
-    size: '4.1 MB • PDF',
+    size: '4.1 MB â€¢ PDF',
     desc: 'Guidelines for corporate donors, CSR project matrices, monitoring methodologies, and tax-exemption mechanisms.',
   },
 ];
@@ -204,115 +204,6 @@ export default function AboutPage() {
         bottomShape="wave"
         bottomColor="#ffffff"
       />
-
-      {/* 2. OUR STORY & FOUNDER PORTRAIT */}
-      <section
-        id="story"
-        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
-      >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            <div className="lg:col-span-7 space-y-5">
-              <ScrollReveal animation="fade-right">
-                <div className="flex items-center gap-3">
-                  <span className="w-6 h-[1.5px] bg-[#D6AD60] flex-shrink-0" />
-                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#9A7B3E] uppercase">
-                    OUR BACKGROUND
-                  </span>
-                </div>
-                <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0B1B38] leading-tight mt-2.5">
-                  Our Background
-                </h2>
-
-                <div className="space-y-4 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed mt-4">
-                  <p>
-                    Dinabandhu Foundation was conceptualised and founded by{' '}
-                    <strong className="text-[#0B1B38]">Mrs. Shovana Devi</strong>{' '}
-                    in the memory of her late husband{' '}
-                    <strong className="text-[#0B1B38]">Mr. Dinabandhu Panigrahi</strong>{' '}
-                    in 1999.
-                  </p>
-                  <p>
-                    Mr. Panigrahi came from an extremely humble background in
-                    the district of Bhadrak in coastal Odisha, India. He was
-                    extremely passionate about getting educated to the highest
-                    level, although he had lost his parents in early childhood.
-                    His determination eventually enabled him to acquire a
-                    Master&rsquo;s Degree in Education from Patna University and
-                    then another Master&rsquo;s Degree in Education from the
-                    University of Leeds in the United Kingdom.
-                  </p>
-                  <p>
-                    He had been a student at Leeds with a Commonwealth
-                    Scholarship granted to him by the British Government in
-                    1946. He had been in educational administration, focusing on
-                    primary education, secondary education and adult education.
-                    He was responsible for setting up a school in his own native
-                    village, which went on to do very well eventually.
-                  </p>
-                </div>
-
-                {/* Editorial pullquote line without heavy card */}
-                <blockquote className="pl-4 border-l-4 border-[#D6AD60] text-xs sm:text-sm text-[#0B1B38] italic mt-6">
-                  Founded in 1999 • Inspiring education, research, and socio-economic empowerment from coastal Bhadrak across Odisha.
-                </blockquote>
-              </ScrollReveal>
-            </div>
-
-            {/* Founder Archival Portrait Cameo Card */}
-            <div id="founder" className="scroll-mt-24 lg:col-span-5">
-              <ScrollReveal animation="fade-left">
-                <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-t-[4.5rem] rounded-b-2xl p-6 sm:p-8 shadow-2xl border border-white/15 border-t-4 border-t-[#D6AD60] space-y-5 text-center relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
-                  <div className="absolute top-0 right-0 w-36 h-36 bg-[#D6AD60]/10 rounded-full blur-2xl pointer-events-none" />
-
-                  <div className="w-28 h-28 sm:w-36 sm:h-36 mx-auto rounded-full overflow-hidden shadow-xl ring-4 ring-[#D6AD60]/40 border-2 border-[#D6AD60] group-hover:scale-105 transition-transform bg-[#f5efe3] relative z-10">
-                    <Image
-                      src="/images/dinabandhu-panigrahi.jpg"
-                      alt="Late Sri Dinabandhu Panigrahi"
-                      width={160}
-                      height={160}
-                      className="w-full h-full object-cover object-top"
-                    />
-                  </div>
-
-                  <div className="space-y-1 relative z-10">
-                    <span className="text-[10px] sm:text-xs uppercase font-bold tracking-[0.16em] text-[#D6AD60] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30">
-                      IN LOVING MEMORY
-                    </span>
-                    <h3 className="font-serif text-xl sm:text-2xl font-bold text-white pt-1.5">
-                      Late Sri Dinabandhu Panigrahi
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#D6AD60] font-mono font-semibold">
-                      1917–1997
-                    </p>
-                  </div>
-
-                  <ul className="space-y-2 text-xs text-slate-200 text-left border-t border-white/15 pt-4 relative z-10">
-                    <li>
-                      • <strong className="text-white">Commonwealth Scholar</strong>{' '}
-                      (University of Leeds, UK, 1946)
-                    </li>
-                    <li>
-                      • <strong className="text-white">Master&rsquo;s in Education</strong>{' '}
-                      (Patna University &amp; University of Leeds)
-                    </li>
-                    <li>• Educational Administration: Primary, Secondary &amp; Adult Education</li>
-                    <li>• Pioneer Village School Founder in Bhadrak, Odisha</li>
-                  </ul>
-
-                  <div className="pt-3 text-xs text-slate-300 border-t border-white/15 relative z-10">
-                    <span>Conceptualised &amp; Founded By: </span>
-                    <strong className="text-[#D6AD60]">Mrs. Shovana Devi (1999)</strong>
-                  </div>
-                </div>
-              </ScrollReveal>
-            </div>
-          </div>
-        </div>
-
-        <SectionDivider variant="slant-down" fillColor="#F4F7FB" />
-      </section>
 
       {/* 3. LEADERSHIP & GOVERNANCE - OPEN SPLIT PROFILES */}
       <section
@@ -412,7 +303,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-3 text-xs sm:text-sm text-slate-200 leading-relaxed">
                 <p>
-                  Mrs. Shovana Devi formed{' '}
+                  Dr. B. B. Panigrahi, IRS (Retd.) formed{' '}
                   <strong className="text-white">
                     Dinabandhu Foundation for Educational Research and Socio
                     Economic Development (Dinabandhu Foundation)
@@ -470,7 +361,7 @@ export default function AboutPage() {
               <div className="border-t border-b border-white/20 divide-y divide-white/15 text-xs sm:text-sm">
                 <div className="py-4 flex justify-between items-baseline gap-4">
                   <strong className="text-white font-semibold">Indian Trust Act, 1882</strong>
-                  <span className="text-[#D6AD60] text-xs text-right">Bhubaneswar (Est. 1999)</span>
+                  <span className="text-[#D6AD60] text-xs text-right">Bhubaneswar (Est. 2022)</span>
                 </div>
                 <div className="py-4 flex justify-between items-baseline gap-4">
                   <strong className="text-white font-semibold">Sections 12AA &amp; 80G</strong>
@@ -797,7 +688,7 @@ export default function AboutPage() {
                       {rep.type}
                     </span>
                     <span className="text-xs font-mono text-slate-500">{rep.period}</span>
-                    <span className="text-[11px] font-mono text-slate-400">• {rep.size}</span>
+                    <span className="text-[11px] font-mono text-slate-400">â€¢ {rep.size}</span>
                   </div>
                   <h3 className="font-serif text-base sm:text-lg font-bold text-[#0B1B38]">
                     {rep.title}

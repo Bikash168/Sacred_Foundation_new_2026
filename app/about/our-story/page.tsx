@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -10,14 +10,14 @@ import SectionDivider from '@/components/SectionDivider';
 
 const MILESTONES = [
   {
-    year: '1917–1997',
-    title: 'The Inspiration: Late Sri Dinabandhu Panigrahi',
-    desc: 'Born in humble circumstances in Bhadrak, Odisha, Sri Dinabandhu Panigrahi overcame early parental loss to earn a Commonwealth Scholarship (1946) to the University of Leeds, UK, and pioneered primary, secondary, and adult education in coastal Odisha.',
+    year: '1917â€“1997',
+    title: 'The Inspiration: Dr. B. B. Panigrahi, IRS (Retd.)',
+    desc: 'Born in humble circumstances in Bhadrak, Odisha, Dr. B. B. Panigrahi, IRS (Retd.) overcame early parental loss to earn a Commonwealth Scholarship (1946) to the University of Leeds, UK, and pioneered primary, secondary, and adult education in coastal Odisha.',
   },
   {
-    year: '1999',
+    year: '2022',
     title: 'Foundation Established in Bhubaneswar',
-    desc: 'Mrs. Shovana Devi conceptualised and registered Dinabandhu Foundation for Educational Research and Socio Economic Development under the Indian Trust Act, 1882, appointing Dr. B. B. Panigrahi and Mrs. Smita Panigrahi as trustees.',
+    desc: 'Dr. B. B. Panigrahi, IRS (Retd.) conceptualised and registered Dinabandhu Foundation for Educational Research and Socio Economic Development under the Indian Trust Act, 1882, appointing Dr. B. B. Panigrahi and Mrs. Smita Panigrahi as trustees.',
   },
   {
     year: '2000s',
@@ -35,8 +35,8 @@ export default function OurStoryPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US • OUR STORY"
-        title="Our Story: Conceptualised in 1999 for Educational & Social Progress"
+        eyebrow="ABOUT US â€¢ OUR STORY"
+        title="Our Story: Conceptualised in 2022 for Educational & Social Progress"
         subtitle="From a coastal village school vision in Bhadrak to empowering 10,000+ community members and graduates across 10 districts of Odisha."
         bottomShape="wave"
         bottomColor="#ffffff"
@@ -60,10 +60,10 @@ export default function OurStoryPage() {
                 <div className="space-y-4 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed pt-2">
                   <p>
                     Dinabandhu Foundation was conceptualised and founded by{' '}
-                    <strong className="text-[#0B1B38]">Mrs. Shovana Devi</strong>{' '}
+                    <strong className="text-[#0B1B38]">Dr. B. B. Panigrahi, IRS (Retd.)</strong>{' '}
                     in the memory of her late husband{' '}
-                    <strong className="text-[#0B1B38]">Mr. Dinabandhu Panigrahi</strong>{' '}
-                    in 1999.
+                    <strong className="text-[#0B1B38]">Mr. Dr. B. B. Panigrahi, IRS (Retd.)</strong>{' '}
+                    in 2022.
                   </p>
                   <p>
                     Mr. Panigrahi came from an extremely humble background in
@@ -116,7 +116,7 @@ export default function OurStoryPage() {
                 </div>
                 <div className="mt-4 grid grid-cols-3 divide-x divide-slate-200 text-center pt-2">
                   <div>
-                    <span className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38] block">1999</span>
+                    <span className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38] block">2022</span>
                     <span className="text-[11px] text-slate-500">Year Established</span>
                   </div>
                   <div>

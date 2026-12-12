@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useState } from 'react';
 import {
@@ -145,7 +145,7 @@ export default function CSRPartnershipsPage() {
                     </div>
                     <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Year of Establishment</dt>
-                      <dd className="font-bold text-white text-right">1999 (27+ Years Legacy)</dd>
+                      <dd className="font-bold text-white text-right">2022 (27+ Years Legacy)</dd>
                     </div>
                   </dl>
 
@@ -285,7 +285,7 @@ export default function CSRPartnershipsPage() {
                         type="text"
                         value={formData.estimatedBudget}
                         onChange={(e) => setFormData({ ...formData, estimatedBudget: e.target.value })}
-                        placeholder="e.g. ₹10 Lakhs - ₹50 Lakhs"
+                        placeholder="e.g. â‚¹10 Lakhs - â‚¹50 Lakhs"
                         className="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-[#F4F7FB]/50 text-sm text-[#0B1B38] focus:bg-white focus:ring-2 focus:ring-[#193B8A] focus:border-[#193B8A] focus:outline-none transition-colors"
                       />
                     </div>

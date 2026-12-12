@@ -197,16 +197,6 @@ export default function CoreFocusAreasSection() {
                     <div className="relative w-full bg-[#0B1B38] overflow-hidden">
                       {'collageImages' in card && card.collageImages ? (
                         <div className="grid grid-cols-2 gap-1 bg-white">
-                          <div className="col-span-2 overflow-hidden">
-                            <Image
-                              src={card.image}
-                              alt={card.imageAlt}
-                              width={1200}
-                              height={600}
-                              sizes="(max-width: 1024px) 100vw, 55vw"
-                              className="w-full h-48 sm:h-56 object-cover block group-hover:scale-[1.03] transition-transform duration-500"
-                            />
-                          </div>
                           {card.collageImages.map((img, i) => (
                             <div key={i} className="overflow-hidden">
                               <Image
@@ -215,7 +205,7 @@ export default function CoreFocusAreasSection() {
                                 width={600}
                                 height={400}
                                 sizes="(max-width: 1024px) 50vw, 28vw"
-                                className="w-full h-32 sm:h-40 object-cover block group-hover:scale-[1.03] transition-transform duration-500"
+                                className="w-full h-52 sm:h-64 object-cover block group-hover:scale-[1.03] transition-transform duration-500"
                               />
                             </div>
                           ))}

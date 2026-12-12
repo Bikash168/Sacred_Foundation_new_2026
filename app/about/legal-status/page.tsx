@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import Link from 'next/link';
@@ -11,7 +11,7 @@ export default function LegalStatusPage() {
   return (
     <div className="w-full overflow-x-hidden">
       <PageHeader
-        eyebrow="ABOUT US • LEGAL STATUS & REGISTRATIONS"
+        eyebrow="ABOUT US â€¢ LEGAL STATUS & REGISTRATIONS"
         title="Statutory Constitution, Trust Registration & Tax Exemptions"
         subtitle="Registered under the Indian Trust Act, 1882 at Bhubaneswar and certified under Sections 12AA and 80G of the Indian Income-tax Act, 1961."
         bottomShape="step-gold"
@@ -35,7 +35,7 @@ export default function LegalStatusPage() {
               </h2>
               <div className="space-y-3.5 text-xs sm:text-sm text-slate-200 leading-relaxed">
                 <p>
-                  Mrs. Shovana Devi formed{' '}
+                  Dr. B. B. Panigrahi, IRS (Retd.) formed{' '}
                   <strong className="text-white">
                     Dinabandhu Foundation for Educational Research and Socio
                     Economic Development (Dinabandhu Foundation)
@@ -113,7 +113,7 @@ export default function LegalStatusPage() {
                 </div>
                 <div className="py-4 flex flex-wrap justify-between items-baseline gap-2">
                   <dt className="font-semibold text-white">Year of Formation</dt>
-                  <dd className="text-slate-200">1999</dd>
+                  <dd className="text-slate-200">2022</dd>
                 </div>
               </dl>
 
