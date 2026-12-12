@@ -27,6 +27,16 @@ const HERO_SLIDES: HeroSlide[] = [
     imageAlt: 'Community Yoga, Meditation and Holistic Health Session',
   },
   {
+    number: '01',
+    title: 'Health & Community Wellness',
+    description:
+      'Preventive healthcare awareness, diagnostic outreach, maternal-child nutrition, and clean drinking water across rural Odisha.',
+    ctaLabel: 'Explore Health',
+    href: '/what-we-do/health',
+    image: '/images/hero/hero-health-2.jpg',
+    imageAlt: 'Community Health & Donation Drive at Trident Academy of Technology',
+  },
+  {
     number: '02',
     title: 'Environment & Sustainability',
     description:
@@ -43,8 +53,18 @@ const HERO_SLIDES: HeroSlide[] = [
       'Empowering Odisha youth and women with industry-aligned technical education, vocational certifications, and green jobs.',
     ctaLabel: 'Explore Skill Development',
     href: '/what-we-do/skill-development',
-    image: '/images/hero/hero-skill.jpg',
-    imageAlt: 'Students in Technical Academic Library and Skill Development Hub',
+    image: '/images/hero/hero-skill-1.jpg',
+    imageAlt: 'Vocational & Technical Skill Development Workshop',
+  },
+  {
+    number: '03',
+    title: 'Skill Development & Livelihoods',
+    description:
+      'Empowering Odisha youth and women with industry-aligned technical education, vocational certifications, and green jobs.',
+    ctaLabel: 'Explore Skill Development',
+    href: '/what-we-do/skill-development',
+    image: '/images/hero/hero-skill-2.jpg',
+    imageAlt: 'Skill Development Students & Community Cohort',
   },
 ];
 
