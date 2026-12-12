@@ -94,7 +94,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="relative w-full min-h-[540px] sm:min-h-[620px] lg:min-h-[90vh] flex items-center justify-center overflow-hidden bg-[#0B1B38] text-white pt-20 sm:pt-24 pb-12"
+      className="relative w-full min-h-[540px] sm:min-h-[620px] lg:min-h-[90vh] flex items-end justify-start overflow-hidden bg-[#0B1B38] text-white pt-20 sm:pt-24 pb-16 sm:pb-20"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -145,14 +145,20 @@ export default function HeroCarousel() {
         <ChevronRight className="w-5 h-5" />
       </button>
 
-      {/* Reduced & Centered Content Box */}
-      <div className="relative z-10 w-full max-w-2xl mx-auto px-14 sm:px-6">
-        <div className="bg-[#0B1B38]/60 backdrop-blur-md border border-[#D6AD60]/45 ring-1 ring-white/15 rounded-tl-[3.5rem] rounded-br-[3.5rem] rounded-tr-lg rounded-bl-lg px-7 py-6 sm:px-12 sm:py-8 text-center shadow-2xl space-y-3 sm:space-y-4 transition-all duration-500">
-          <h1 className="font-sans text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight drop-shadow-sm">
+      {/* Bottom Gradient Scrim for Legibility */}
+      <div
+        className="absolute inset-0 z-[1] bg-gradient-to-t from-[#0B1B38]/90 via-[#0B1B38]/35 to-transparent pointer-events-none"
+        aria-hidden="true"
+      />
+
+      {/* Bottom-Left Editorial Content Overlay */}
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-14 sm:px-16 lg:px-20">
+        <div className="max-w-xl border-l-4 border-[#D6AD60] pl-4 sm:pl-6 py-1 text-left space-y-2.5 sm:space-y-3 transition-all duration-500">
+          <h1 className="font-sans text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight drop-shadow-md">
             {currentSlide.title}
           </h1>
 
-          <p className="text-xs sm:text-sm md:text-base text-slate-100 leading-relaxed max-w-xl mx-auto">
+          <p className="text-xs sm:text-sm md:text-base text-slate-100 leading-relaxed drop-shadow">
             {currentSlide.description}
           </p>
 
