@@ -23,6 +23,15 @@ export default function OurFounderPage() {
       {/* 2. Founding Visionary & Trust Perpetuation */}
       <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-5 sm:px-8 space-y-6 text-center">
+          <div className="w-32 h-32 sm:w-40 sm:h-40 mx-auto rounded-full overflow-hidden border-4 border-[#D6AD60] shadow-lg bg-white">
+            <Image
+              src="/images/bb-panigrahi.jpg"
+              alt="Dr. B. B. Panigrahi, IRS (Retd.)"
+              width={160}
+              height={160}
+              className="w-full h-full object-cover"
+            />
+          </div>
           <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase block">
             CARRYING THE TORCH FORWARD
           </span>

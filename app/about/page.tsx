@@ -229,7 +229,7 @@ export default function AboutPage() {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-300/80 border-t border-slate-200 pt-8">
+          <div className="grid grid-cols-1 divide-y divide-slate-300/80 border-t border-slate-200 pt-8">
             {LEADERSHIP_PROFILES.map((leader, i) => (
               <ScrollReveal
                 key={leader.name}
