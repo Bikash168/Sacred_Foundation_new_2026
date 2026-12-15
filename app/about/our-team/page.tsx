@@ -49,12 +49,6 @@ const LEADERSHIP_PROFILES = [
 
 const TEAM_UNITS = [
   {
-    src: '/images/drive/photo_1__MG_2324.JPG',
-    tag: 'Leadership',
-    title: 'Trustees & Directors',
-    desc: 'Guiding institutional strategy, higher technical education standards, and transparent governance.',
-  },
-  {
     src: '/images/drive/photo_47_IMG_20251219_155359.jpg',
     tag: 'Ecology',
     title: 'Ecological Specialists',
