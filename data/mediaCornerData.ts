@@ -92,6 +92,33 @@ export const NEWS_DISPATCHES: NewsDispatch[] = [
 
 export const CAMPAIGN_EVENTS: CampaignEvent[] = [
   {
+    id: 'bput-hackathon-2026',
+    title: 'BPUT Hackathon 2026 — Grand Finale',
+    date: '12th & 13th November 2026',
+    location: 'BPUT, Chhend, Rourkela',
+    desc: 'Student innovation teams mentored by Trident Academy of Technology and SACRED Foundation winning 1st & 2nd Runner Up honours at the BPUT Hackathon 2026.',
+    type: 'Innovation & Skills',
+    image: '/images/initiatives/bput-hackathon-2026.jpg',
+  },
+  {
+    id: 'csr-conclave-2025',
+    title: 'CSR Conclave: CSR for Sustainability — Action to Impact',
+    date: '8th & 9th February 2025',
+    location: 'Trident Academy of Technology, Bhubaneswar',
+    desc: 'Conclave organized by Trident Academy of Technology in association with SACRED Foundation bringing together industry and CSR leaders on sustainable impact.',
+    type: 'CSR Conclave',
+    image: '/images/initiatives/csr-conclave-2025.jpg',
+  },
+  {
+    id: 'hr-conclave-2023',
+    title: 'HR Conclave 2023: Bridging the Aspiration Capability Gap',
+    date: '9th December 2023',
+    location: 'Suryansh Hotel, Bhubaneswar, Odisha',
+    desc: 'Industry-academia HR leadership dialogue organized by Trident Group of Institutions to align youth skilling and employability.',
+    type: 'HR Conclave',
+    image: '/images/initiatives/hr-conclave-2023.jpg',
+  },
+  {
     id: 'green-skilling-conclave',
     title: 'Odisha Green Skilling Conclave 2026',
     date: 'Upcoming • December 12, 2026',
@@ -173,6 +200,15 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
 ];
 
 export const PRESS_HIGHLIGHTS: PressHighlight[] = [
+  {
+    id: 'solar-media-briefing',
+    publication: 'Regional Press • Bhubaneswar Solar Array',
+    date: 'January 2025',
+    category: 'Environment',
+    headline: 'Media Briefing on Clean Solar Infrastructure',
+    summary:
+      'Chairperson Smt. Smitarani Panigrahi interacting with regional press at the newly commissioned rooftop solar installation.'
+  },
   {
     id: 'press-1',
     publication: 'Regional Development Desk • Odisha',

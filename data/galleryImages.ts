@@ -21,16 +21,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     description: 'Chairperson Smt. Smitarani Panigrahi inaugurating the on-grid rooftop solar power plant advancing clean renewable campus energy.'
   },
   {
-    id: 'init-solar-press',
-    src: '/images/initiatives/solar-press-interview.jpg',
-    title: 'Media Briefing on Clean Solar Infrastructure',
-    category: 'environment',
-    categoryLabel: 'Environment',
-    location: 'Bhubaneswar Solar Array',
-    date: 'January 2025',
-    description: 'Chairperson Smt. Smitarani Panigrahi interacting with regional press at the newly commissioned rooftop solar installation.'
-  },
-  {
     id: 'init-compost',
     src: '/images/initiatives/compost-unit.jpg',
     title: 'Automated Organic Composting Machine',
