@@ -76,6 +76,10 @@ const FOCUS_CARDS: FocusCard[] = [
         src: '/images/initiatives/ro-technical-training.jpg',
         alt: 'Technical & Vocational Skill Training Session',
       },
+      {
+        src: '/images/initiatives/bput-hackathon-2026.jpg',
+        alt: 'BPUT Hackathon 2026 Winners & Mentors',
+      },
     ],
     icon: GraduationCap,
     topBorderClass: 'border-t-[#D6AD60]',
@@ -97,6 +101,16 @@ const FOCUS_CARDS: FocusCard[] = [
     href: '/what-we-do/environment-and-sustainability',
     image: '/images/initiatives/coastal-cleanup-day.jpg',
     imageAlt: 'International Ocean Coastal Clean Up Day Drive',
+    collageImages: [
+      {
+        src: '/images/initiatives/coastal-cleanup-day.jpg',
+        alt: 'International Ocean Coastal Clean Up Day Drive',
+      },
+      {
+        src: '/images/initiatives/rooftop-solar-founders.jpg',
+        alt: 'Rooftop Solar Clean Energy Installation',
+      },
+    ],
     icon: Leaf,
     topBorderClass: 'border-t-[#193B8A]',
     iconBgClass: 'bg-[#193B8A]',
@@ -198,14 +212,25 @@ export default function CoreFocusAreasSection() {
                       {'collageImages' in card && card.collageImages ? (
                         <div className="grid grid-cols-2 gap-1 bg-white">
                           {card.collageImages.map((img, i) => (
-                            <div key={i} className="overflow-hidden">
+                            <div
+                              key={i}
+                              className={`overflow-hidden ${
+                                i === 2 ? 'col-span-2' : ''
+                              }`}
+                            >
                               <Image
                                 src={img.src}
                                 alt={img.alt}
-                                width={600}
-                                height={400}
-                                sizes="(max-width: 1024px) 50vw, 28vw"
-                                className="w-full h-52 sm:h-64 object-cover block group-hover:scale-[1.03] transition-transform duration-500"
+                                width={i === 2 ? 1200 : 600}
+                                height={i === 2 ? 500 : 400}
+                                sizes={
+                                  i === 2
+                                    ? '(max-width: 1024px) 100vw, 55vw'
+                                    : '(max-width: 1024px) 50vw, 28vw'
+                                }
+                                className={`w-full object-cover block group-hover:scale-[1.03] transition-transform duration-500 ${
+                                  i === 2 ? 'h-48 sm:h-56' : 'h-36 sm:h-44'
+                                }`}
                               />
                             </div>
                           ))}
