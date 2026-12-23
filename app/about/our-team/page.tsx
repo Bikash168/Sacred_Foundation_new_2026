@@ -26,12 +26,6 @@ const TEAM_MEMBERS = [
     bio: 'Leading SkillEM vocational training cohorts, community mobilization, and placement linkages.',
   },
   {
-    name: 'Padmalava Pati',
-    role: 'Executive Assistant',
-    photo: '/images/team/member-3.jpg',
-    bio: 'Supporting field implementation, digital systems, and youth skilling initiatives.',
-  },
-  {
     name: 'Pranjal Mund',
     role: 'Executive Assistant',
     photo: '/images/team/member-5.jpg',
@@ -42,6 +36,12 @@ const TEAM_MEMBERS = [
     role: 'Executive Assistant',
     photo: '/images/team/member-6.jpg',
     bio: 'Driving awareness campaigns, volunteer engagement, and documentation of field impact.',
+  },
+  {
+    name: 'Padmalava Pati',
+    role: 'Executive Assistant',
+    photo: '/images/team/member-3.jpg',
+    bio: 'Supporting field implementation, digital systems, and youth skilling initiatives.',
   },
 ];
 
